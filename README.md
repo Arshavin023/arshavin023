@@ -29,10 +29,6 @@ Highlights:
 
 • Sped up data ingestion ~5x and cut infrastructure overhead 33% through a migration to AWS
 
-Currently a PostgreSQL Database Consultant at Stormatics, working on HA (high-availability) architecture, database migrations, performance tuning and access control for AI agents.
-
-Tech Stack: PostgreSQL (Patroni, EDB/EFM, pgBackRest, PgBouncer, TimescaleDB), Python, SQL, Bash, Go, Airflow, Kafka, Spark, AWS, GCP, Docker, Kubernetes, Prometheus, Grafana
-
 ---
 
 ## 🛠️ Tech Stack
