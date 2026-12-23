@@ -18,11 +18,17 @@
 I build and run the data platforms businesses can’t afford to lose: high-availability PostgreSQL, data pipelines and data architecture for clinical and payment systems.
 
 Highlights:
+
 • Led the migration of a payment processor’s 50 TB production database from Patroni to EDB Postgres/EFM, with a tested rollback path.
+
 • Designed and ran a clinical data warehouse for 600 health facilities, with PII encryption and masking built in
+
 • Built the data layer for a conversational analytics (text-to-SQL) application that lets non-technical staff query clinical data in plain English
+
 • Cut WAL generation by 25% on a database producing ~1.7 TB of WAL per day
+
 • Sped up data ingestion ~5x and cut infrastructure overhead 33% through a migration to AWS
+
 Currently a PostgreSQL Database Consultant at Stormatics, working on HA (high-availability) architecture, database migrations, performance tuning and access control for AI agents.
 
 Tech Stack: PostgreSQL (Patroni, EDB/EFM, pgBackRest, PgBouncer, TimescaleDB), Python, SQL, Bash, Go, Airflow, Kafka, Spark, AWS, GCP, Docker, Kubernetes, Prometheus, Grafana
